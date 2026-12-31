@@ -75,12 +75,6 @@ header nav a{background:linear-gradient(currentColor 0 0) 0 33px/0 1px no-repeat
 .bts{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}
 footer .nome{grid-column:1/-1;margin:0 calc(var(--g)*-1);height:40vw;background:url(img/nome.webp) 50% 0/100% auto;-webkit-mask:linear-gradient(#000 80%,#0000);mask:linear-gradient(#000 80%,#0000)}
 body:has(#home[hidden]) .nome{-webkit-mask:linear-gradient(#0000,#000 14%,#000 80%,#0000);mask:linear-gradient(#0000,#000 14%,#000 80%,#0000)}
-.vento{position:absolute;inset:-18vw 0 auto;height:58vw;overflow:hidden;pointer-events:none;--l:116vw}
-.vento::before,.vento::after{content:"";position:absolute;inset:0 auto 0 calc(var(--l)*-1);width:calc(100% + var(--l));background:url(img/vento.webp) 0 0/var(--l) 100%;animation:vento 26s linear infinite paused}
-.vento::after{animation-duration:15s;opacity:.7;top:14%;bottom:-14%}
-.vento.on::before,.vento.on::after{animation-play-state:running;will-change:transform}
-@keyframes vento{to{transform:translate3d(var(--l),0,0)}}
-body:has(#home[hidden]) .vento{top:0;height:40vw;--l:80vw}
 footer{position:relative;padding:0 var(--g) 30px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
 footer .aviso{grid-column:1/-1;max-width:none;font-size:16px}footer>p:not(.cred,.aviso){font:500 clamp(24px,2vw,30px)/1.25 Cormorant,Georgia,serif;max-width:14em}footer li{color:var(--suave);font-size:15px}footer .cred{color:var(--suave);font-size:15px}footer li a{display:inline-flex;min-height:40px;align-items:center}footer li a:hover{color:var(--roxo)}
 footer .cred{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 30px;border-top:1px solid var(--fio);padding-top:20px}
@@ -128,7 +122,7 @@ header{height:62px}html{scroll-padding-top:62px}header .m{width:98px;height:44px
 .cleia,.loja{grid-template-columns:minmax(0,1fr)}.cleia figure{height:104vw}.cleia>div,.loja>div{padding:44px var(--g) 60px}.loja figure{padding:44px 40px}.loja dd{font-size:20px}
 .praia{height:118vw}.praia::after{background:linear-gradient(#0000 40%,#0b1c3acc)}.praia div{right:var(--g);max-width:none}.praia .bt{width:100%}
 .nos{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.nos li{scroll-snap-align:start}
-.bts .bt{width:100%}footer{grid-template-columns:1fr 1fr}.vento{top:-30vw;height:92vw;--l:184vw}body:has(#home[hidden]) .vento{height:58vw;--l:116vw}footer .nome{height:58vw;background-size:142vw auto}.loja::before{background-size:142vw auto;-webkit-mask:linear-gradient(#000 44%,#0000 62%,#0000 84%,#000 99%);mask:linear-gradient(#000 44%,#0000 62%,#0000 84%,#000 99%)}footer>p:not(.cred,.aviso){grid-column:1/-1}
+.bts .bt{width:100%}footer{grid-template-columns:1fr 1fr}footer .nome{height:58vw;background-size:142vw auto}.loja::before{background-size:142vw auto;-webkit-mask:linear-gradient(#000 44%,#0000 62%,#0000 84%,#000 99%);mask:linear-gradient(#000 44%,#0000 62%,#0000 84%,#000 99%)}footer>p:not(.cred,.aviso){grid-column:1/-1}
 #lista,#peca{padding-top:62px}.barra{top:62px;padding-block:0;flex-wrap:nowrap;flex-direction:column;align-items:stretch;gap:0}.barra nav{margin-right:calc(var(--g)*-1)}#cores{overflow-x:auto;scrollbar-width:none}#cores button{flex:none}
 .grade{grid-template-columns:repeat(2,minmax(0,1fr))}.pc .tg,.grade .tg{padding:10px 10px 22px 12px;font-size:15px}
 .mais{grid-template-columns:1fr;margin-block:40px 60px}.mais ul{columns:1}

@@ -64,6 +64,7 @@ const cc=[['terracota','cleia-terracota'],['preto','cleia-preto'],['marrom','cle
 $('ccor').innerHTML=cc.map(([t],i)=>`<button aria-pressed="${!i}" aria-label="${tons[t][0]}" style="--c:${tons[t][1]}"><i></i></button>`).join('');
 [...$('ccor').children].forEach((b,i)=>b.onclick=()=>{[...$('ccor').children].forEach((x,j)=>x.setAttribute('aria-pressed',i==j));[...$('cfoto').children].forEach((x,j)=>x.classList.toggle('v',i==j));$('cver').href='#peca-'+cc[i][1]});
 const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('on',x.isIntersecting))).observe(document.querySelector('.vento'));
 const anda=d=>$('fita').scrollBy({left:d*$('fita').clientWidth*.75,behavior:calmo?'auto':'smooth'});
 document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>anda(+b.dataset.s));
 $('fita').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d&&e.target==$('fita')){e.preventDefault();anda(d)}};
